@@ -43,4 +43,4 @@ bin/
 .idea
 allure-results/
 allure-reports/
-config.properties
+src/test/resources/config.properties
